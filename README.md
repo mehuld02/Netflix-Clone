@@ -11,12 +11,12 @@ A modern Netflix landing page clone built with **React.js**, featuring a dynamic
   - Modal-based login popup on home page
   - Separate route for `/signin` page
 - 🏠 Home page with:
-  - 🎬 Hero section (`Main`)
-  - 🎞️ Swiper carousel section (`Swipper`)
-  - 🧾 Feature cards (`Card`)
-  - ❓ FAQ section (`FAQ`)
-  - 📧 Email subscription (`Email`)
-  - 🔻 Footer (`Footer`)
+  - 🎬 Hero section 
+  - 🎞️ Swiper carousel section 
+  - 🧾 Feature cards 
+  - ❓ FAQ section 
+  - 📧 Email subscription 
+  - 🔻 Footer 
 - 🧭 Routing with React Router
 
 ## 🧪 Tech Stack
