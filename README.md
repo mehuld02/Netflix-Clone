@@ -3,7 +3,7 @@ A modern Netflix landing page clone built with **React.js**, featuring a dynamic
 
 ## 🖼️ Screenshot
 
-![alt text](image.png)
+<img width="1871" height="873" alt="Screenshot 2025-08-04 144701" src="https://github.com/user-attachments/assets/9876353f-0f02-441b-a3d3-093b931ce83d" />
 
 ## 🚀 Features
 
